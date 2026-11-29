@@ -6,7 +6,7 @@ Trabajo Práctico Obligatorio de Desarrollo de Aplicaciones I (UADE, 2.º cuatri
 
 **Estado (29/11/2026): entrega final.** Versión 1.0.9, con los siete requisitos funcionales implementados, 760 pruebas automáticas en la app y 335 en el backend, probada en Android 8, 11 y 16. Desde la 1.0.5 se sumaron, entre otras cosas, el bloqueo del origen de una alerta con la aprobación del administrador, la pantalla Bloqueos, el estado del sistema, el tablero web y el panel de redes para consultoras (decisiones 45 a 64).
 
-**Video de la demo (10 minutos):** https://drive.google.com/file/d/1iFYk8Hh5Ktl_G4WvoD6SQ-RSheq4hzDf/view?usp=sharing
+**Video de la demo (11 minutos, con la viabilidad comercial y el valor social):** https://drive.google.com/file/d/1aiqA5euz2RmFw8A_cC9Dw5pYNObMkS_j/view?usp=sharing
 
 ## Capturas
 
