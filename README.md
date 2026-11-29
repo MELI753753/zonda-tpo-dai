@@ -238,6 +238,10 @@ Están en [docs/decisiones.md](docs/decisiones.md), cada una con su porqué y la
 - **APK sin achicar:** el release no usa R8 y pesa unos 49 MB (decisión 28).
 - **Sin pruebas instrumentadas:** las pantallas se prueban en la JVM con Robolectric y a mano en los emuladores.
 
+## Viabilidad comercial y valor social
+
+El análisis de viabilidad comercial y económica, y del valor e impacto social de Zonda, está en [docs/viabilidad/Zonda_Viabilidad_comercial_y_economica.pdf](docs/viabilidad/Zonda_Viabilidad_comercial_y_economica.pdf): modelo de negocio como servicio (instalación y abono, sin licencias), mercado, precio frente a las alternativas y evaluación a cinco años. En el caso base, con una inversión inicial de USD 8.000, el valor actual neto es de USD 20.008 a una tasa del 20,3 %, la tasa interna de retorno es del 68,3 % y la inversión se recupera en 2,7 años. Las cifras salen de la planilla [docs/viabilidad/Zonda_Modelo_economico_financiero.xlsx](docs/viabilidad/Zonda_Modelo_economico_financiero.xlsx), donde cada supuesto tiene su fuente y los resultados se recalculan al cambiarlo.
+
 ## Forma de trabajo
 
 - GitHub Flow: `main` siempre compila; todo cambio entra por pull request con revisión de otro integrante.
