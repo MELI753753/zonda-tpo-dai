@@ -13,7 +13,7 @@ Lo recorrimos entero el 14/10/2026 en el emulador, con el APK de release firmado
 
 ## 2. El día anterior
 
-1. Ensayo completo con el teléfono de la demo y la notebook conectada a su hotspot. Es la prueba que todavía falta en un teléfono real: que la red del hotspot resuelva el nombre de DuckDNS (riesgo 2), el aviso de Telegram y el sin conexión con los datos móviles.
+1. Ensayo completo con el teléfono de la demo y la notebook conectada a su hotspot: que la red del hotspot resuelva el nombre de DuckDNS (riesgo 2), el aviso de Telegram y el sin conexión con los datos móviles.
 2. En `backend\.env`: `ZONDA_REVISAR_SEMILLA=1`, para que el Resumen tenga revisiones, y `ZONDA_EMITIR_CADA=0`, para que las alertas nuevas aparezcan cuando las larguemos nosotros con `.\zonda.cmd emitir`. Con la semilla real, `ZONDA_REVISAR_SEMILLA=1` deja revisadas como ataque real sus dos únicas altas (la fuerza bruta por FTP y por SSH de pc-rrhh a srv-sueldos), así que Estado arranca en amarillo, con 60 medias y 99 bajas sin revisar. Sale siempre igual: el sorteo de qué alertas se revisan es siempre el mismo.
 3. Instalar el APK firmado. Si el teléfono tenía la versión de debug, desinstalarla antes: tiene otra firma y Android no instala una encima de la otra.
 4. Con el teléfono por USB, `adb shell pm get-app-links ar.edu.uade.zonda` tiene que decir `verified` para `taiel1998.github.io` (en Android 8, `adb shell dumpsys package d` dice `always`). Si no, el botón del aviso abre el navegador.
