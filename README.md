@@ -4,7 +4,9 @@ App Android de alertas de anomalías de red para PyMEs. Es el cliente móvil de 
 
 Trabajo Práctico Obligatorio de Desarrollo de Aplicaciones I (UADE, 2.º cuatrimestre 2026). Integrantes: Melinda Sellés, Rodrigo Nicolás Larrart y Taiel Vinograd.
 
-**Estado (17/10/2026):** versión 1.0.5, con los siete requisitos funcionales implementados, probados en emuladores con Android 8 y Android 16 y ensayados en un teléfono real con Telegram y HTTPS. La 1.0.5 suma lo que pidió el profesor en la corrección del 16/10: perfiles de analista y administrador, asignar alertas, la importancia de cada equipo, el motivo y el registro de cambios, el veredicto con palabras y ayudas, la vuelta sola a la lista después de revisar y el modo oscuro. Antes de la entrega faltan el ensayo con el hotspot y la prueba con usuarios externos (semana del 26/10).
+**Estado (29/11/2026): entrega final.** Versión 1.0.9, con los siete requisitos funcionales implementados, 760 pruebas automáticas en la app y 335 en el backend, probada en Android 8, 11 y 16. Desde la 1.0.5 se sumaron, entre otras cosas, el bloqueo del origen de una alerta con la aprobación del administrador, la pantalla Bloqueos, el estado del sistema, el tablero web y el panel de redes para consultoras (decisiones 45 a 64).
+
+**Video de la demo (10 minutos):** https://drive.google.com/file/d/1iFYk8Hh5Ktl_G4WvoD6SQ-RSheq4hzDf/view?usp=sharing
 
 ## Capturas
 
@@ -215,7 +217,7 @@ Están en [docs/decisiones.md](docs/decisiones.md), cada una con su porqué y la
 
 ## Cómo se probó
 
-- **Pruebas automáticas:** 582 en la app (una se saltea porque necesita la API real) y 97 en el backend. Cubren los casos de uso, los ViewModels, Room con sus migraciones, el cliente HTTP con un servidor de mentira, las pantallas con Compose sobre Robolectric y todas las rutas de la API, incluido el bot con un Telegram falso.
+- **Pruebas automáticas:** 760 en la app (una se saltea porque necesita la API real) y 335 en el backend. Cubren los casos de uso, los ViewModels, Room con sus migraciones, el cliente HTTP con un servidor de mentira, las pantallas con Compose sobre Robolectric y todas las rutas de la API, incluido el bot con un Telegram falso.
 - **Integración continua:** GitHub Actions compila la app (debug y release sin firmar) y corre las pruebas de la app y del backend en cada pull request.
 - **Emuladores:** cada fase se probó en un emulador con Android 16 contra la API local. La versión 1.0.0 firmada se probó en Android 16 y en Android 8.0 contra la API publicada con HTTPS: pareo (TLS 1.3 y TLS 1.2), enlace del aviso verificado, revisión, sin conexión, Resumen y red tranquila.
 - **HTTPS:** `probar_tls.ps1` contra la API publicada, con las siete pruebas en PASA; por la IP en lugar del nombre, la app no manda nada.
